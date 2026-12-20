@@ -6,21 +6,21 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <PackageReference Include="Microsoft.AspNetCore.Identity.UI" Version="10.0.15" />
-    <PackageReference Include="Microsoft.Data.SqlClient.Extensions.Azure" Version="7.1.1" />
+    <PackageReference Include="Microsoft.AspNetCore.Identity.UI" Version="11.0.1" />
+    <PackageReference Include="Microsoft.Data.SqlClient.Extensions.Azure" Version="8.0.0" />
 
     <PackageReference Include="Net.Codecrete.QrCodeGenerator" Version="3.2.1" />
-    <PackageReference Include="Magick.NET-Q16-AnyCPU" Version="15.0.0" />
-    <PackageReference Include="Open.IdentityServer" Version="3.1.1" />
-    <PackageReference Include="Open.IdentityServer.AspNetIdentity" Version="3.1.1" />
-    <PackageReference Include="Open.IdentityServer.EntityFramework" Version="3.1.1" />
+    <PackageReference Include="Magick.NET-Q16-AnyCPU" Version="15.1.2" />
+    <PackageReference Include="Open.IdentityServer" Version="3.1.6" />
+    <PackageReference Include="Open.IdentityServer.AspNetIdentity" Version="3.1.6" />
+    <PackageReference Include="Open.IdentityServer.EntityFramework" Version="3.1.6" />
 
     <PackageReference Include="Sendgrid" Version="9.29.3" />
 
-    <PackageReference Include="Serilog.AspNetCore" Version="10.0.0" />
+    <PackageReference Include="Serilog.AspNetCore" Version="11.0.1" />
     <PackageReference Include="Serilog.Enrichers.Environment" Version="3.0.1" />
     <PackageReference Include="Serilog.Enrichers.Thread" Version="4.0.0" />
-    <PackageReference Include="Serilog.Sinks.Async" Version="2.1.0" />
+    <PackageReference Include="Serilog.Sinks.Async" Version="2.2.0" />
     <PackageReference Include="Serilog.Sinks.ApplicationInsights" Version="5.0.1" />
   </ItemGroup>
 
